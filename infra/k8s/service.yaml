@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dynamic-aryabhata-e5647b603d-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: dynamic-aryabhata-e5647b603d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
